@@ -1,5 +1,5 @@
 #FROM nginx:stable
-FROM nginx:1.19.2-perl
+FROM nginx:1.29.5-perl
 
 ENV TZ=America/Lima
 #ADD ./dist /usr/share/nginx/html
